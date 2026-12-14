@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "liteboost",
+  "version": "1.0.0",
+  "name": "LiteBoost 26.4",
+  "description": "Lightweight client optimization mod for blocks and memory.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.liteboost.LiteBoostClient"
+    ]
+  },
+  "mixins": [
+    "liteboost.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.4",
+    "java": ">=25"
+  }
+}
+
